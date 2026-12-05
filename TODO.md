@@ -1,0 +1,7 @@
+# TODO
+
+- [x] Home page: introduces P. Manogaran as Chief Business Manager at Galaxy Health Insurance, notes 27 years of insurance experience, and uses his supplied professional portrait. Includes friendly copy and summaries for health insurance, life insurance, and mutual-fund guidance. Invites enquiries about Galaxy Business Development Manager or Advisor opportunities. Avoids invented awards or promised outcomes.
+- [x] Contact page: shows the supplied Coimbatore office address, public phone 9843123203, office number 0422 438 4808, and manogaran.lic@gmail.com. Includes appointment and enquiry actions and a friendly invitation.
+- [x] WhatsApp appointment/enquiry: links open a WhatsApp conversation to +91 98431 23203 with a useful prefilled message. The visitor reviews and sends it; the site does not claim to send messages automatically.
+- [x] Two-page navigation and responsive design: clear links connect Home and Contact & appointments, with mobile navigation, accessible focus states, and mobile call-to-action.
+- [x] Credential accuracy: spells the supplied Singapore credential as Fellow Chartered Financial Practitioner (FChFP), based on IFPAS and APFinSA sources; this verifies the title spelling, not the individual's award. Uses Master of Arts (M.A.), AMFI-certified mutual-fund advisor, and Chairman's Club member as supplied by the user.
